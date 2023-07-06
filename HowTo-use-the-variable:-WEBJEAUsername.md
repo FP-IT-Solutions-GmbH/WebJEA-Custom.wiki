@@ -5,6 +5,6 @@ Example:
 
 Create a new Variable in your script and set the Defaultvalue to "WEBJEAUsername"
 
-`[string]$FPITLB020 = "WEBJEAHostname",`
+`[string]$FPITLB020 = "WEBJEAUsername",`
 
 WebJEA will now pass the Username to FPIT_Commands.ps1 in the Variable $EXEC_Value. 
