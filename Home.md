@@ -9,3 +9,5 @@ Welcome to the WebJEA-Custom wiki!
 * [Create Grouped DropDownLists (dynamically filled)](https://github.com/FP-IT-Solutions-GmbH/WebJEA-Custom/wiki/Create-Grouped-DropDownLists-(dynamically-filled))
 
 * [HowTo use the variable: WEBJEAUsername](https://github.com/FP-IT-Solutions-GmbH/WebJEA-Custom/wiki/HowTo-use-the-variable:-WEBJEAUsername)
+
+* [Logging: Eventlog](https://github.com/FP-IT-Solutions-GmbH/WebJEA-Custom/wiki/Logging:-Eventlog)
