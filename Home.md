@@ -1,4 +1,4 @@
-Welcome to the WebJEA-Custom wiki!
+# Welcome to the WebJEA-Custom wiki!
 
 * [Change the visible Name of a Variable in WebJEA](https://github.com/FP-IT-Solutions-GmbH/WebJEA-Custom/wiki/Change-the-visible-Name-of-a-Variable-in-WebJEA)
 
@@ -11,3 +11,6 @@ Welcome to the WebJEA-Custom wiki!
 * [HowTo use the variable: WEBJEAUsername](https://github.com/FP-IT-Solutions-GmbH/WebJEA-Custom/wiki/HowTo-use-the-variable:-WEBJEAUsername)
 
 * [Logging: Eventlog](https://github.com/FP-IT-Solutions-GmbH/WebJEA-Custom/wiki/Logging:-Eventlog)
+
+## Examples
+
